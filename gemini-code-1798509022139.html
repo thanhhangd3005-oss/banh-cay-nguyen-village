@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banh Cay Nguyen Village | A Taste of Sweetness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red-primary: #8E1B1B;
+      --red-dark: #5C0F0F;
+      --gold: #D4AF37;
+      --gold-light: #F3E5AB;
+      --brown: #4A2C2A;
+      --brown-soft: #6E4744;
+      --beige: #FBF6EE;
+      --beige-dark: #F2E6D0;
+      --white: #FFFFFF;
+      --text-main: #2F1E1C;
+      --text-muted: #66504D;
+      --shadow: 0 10px 30px rgba(74, 44, 42, 0.1);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--beige);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .brand-serif {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      background-color: var(--red-dark);
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      padding: 8px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* HEADER & NAVBAR */
+    header {
+      background-color: var(--white);
+      box-shadow: 0 2px 15px rgba(74, 44, 42, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+    }
+    .brand-text strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--red-primary);
+      line-height: 1.1;
+    }
+    .brand-text span {
+      font-size: 0.78rem;
+      color: var(--brown-soft);
+      font-style: italic;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    nav a {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--brown);
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: var(--red-primary);
+    }
+    .nav-cta {
+      background-color: var(--red-primary);
+      color: var(--white) !important;
+      padding: 10px 20px;
+      border-radius: 999px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .nav-cta:hover {
+      background-color: var(--red-dark);
+      transform: translateY(-1px);
+    }
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.8rem;
+      color: var(--red-primary);
+      cursor: pointer;
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--red-dark), var(--red-primary));
+      color: var(--white);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+      padding: 60px 0;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.2);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      line-height: 1.1;
+      margin-bottom: 12px;
+      color: var(--gold-light);
+    }
+    .hero .slogan {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.5rem;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    .hero p {
+      font-size: 1.02rem;
+      color: #F7EAE8;
+      margin-bottom: 28px;
+      max-width: 540px;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--red-dark);
+    }
+    .btn-gold:hover {
+      background-color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+    .btn-outline-light {
+      background: transparent;
+      border: 1.5px solid var(--gold-light);
+      color: var(--gold-light);
+    }
+    .btn-outline-light:hover {
+      background: rgba(255,255,255,0.12);
+    }
+    .hero-image {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 3px solid var(--gold);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* SECTION GENERAL */
+    section {
+      padding: 72px 0;
+    }
+    .section-alt {
+      background-color: var(--beige-dark);
+    }
+    .section-white {
+      background-color: var(--white);
+    }
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+    .section-tag {
+      color: var(--red-primary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 0.8rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .section-header h2 {
+      font-size: clamp(2rem, 3.2vw, 2.7rem);
+      color: var(--brown);
+      margin-bottom: 12px;
+    }
+    .divider {
+      width: 70px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--red-primary), var(--gold));
+      margin: 12px auto 0;
+      border-radius: 99px;
+    }
+
+    /* STORY & INTRO */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .story-img-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 4px solid var(--white);
+    }
+    .story-content h3 {
+      font-size: 1.8rem;
+      color: var(--red-primary);
+      margin-bottom: 14px;
+    }
+    .story-content p {
+      margin-bottom: 14px;
+      color: var(--text-muted);
+    }
+    .commitment-box {
+      background: var(--beige);
+      border-left: 4px solid var(--red-primary);
+      padding: 18px 20px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin-top: 20px;
+    }
+    .commitment-box strong {
+      color: var(--red-primary);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* PROCESS STEPS */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      margin-top: 32px;
+    }
+    .process-card {
+      background: var(--white);
+      padding: 24px 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--gold);
+      position: relative;
+    }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      background: var(--red-primary);
+      color: var(--gold-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .process-card h4 {
+      color: var(--brown);
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    .process-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* PRODUCT SECTION */
+    .product-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .product-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .product-gallery img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+    .product-gallery img:hover {
+      transform: scale(1.02);
+    }
+    .product-gallery img.featured {
+      grid-column: span 2;
+      height: 340px;
+    }
+    .product-card {
+      background: var(--white);
+      padding: 34px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+    .product-card h3 {
+      font-size: 2rem;
+      color: var(--brown);
+      margin-bottom: 8px;
+    }
+    .price-tag {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--red-primary);
+      margin: 12px 0 18px;
+    }
+    .spec-list {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+    .spec-list li {
+      padding: 10px 0;
+      border-bottom: 1px dashed #DFCDB5;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+    .spec-list li span:first-child {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .spec-list li span:last-child {
+      color: var(--brown);
+      font-weight: 600;
+      text-align: right;
+    }
+    .btn-red {
+      background-color: var(--red-primary);
+      color: var(--white);
+      width: 100%;
+      padding: 14px;
+      font-size: 1rem;
+    }
+    .btn-red:hover {
+      background-color: var(--red-dark);
+    }
+
+    /* INGREDIENTS */
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .ing-card {
+      background: var(--white);
+      padding: 26px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .ing-card h3 {
+      font-size: 1.5rem;
+      color: var(--red-primary);
+      margin-bottom: 12px;
+      border-bottom: 2px solid var(--beige-dark);
+      padding-bottom: 8px;
+    }
+    .ing-card ul {
+      padding-left: 18px;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+    .ing-card li {
+      margin-bottom: 10px;
+    }
+    .allergy-warning {
+      margin-top: 28px;
+      background: #FFF3F2;
+      border: 1.5px solid #D97E7A;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      color: #6B1E1A;
+    }
+    .allergy-warning h4 {
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    /* PRESERVATION */
+    .storage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .storage-item {
+      background: var(--beige);
+      padding: 22px;
+      border-radius: var(--radius);
+      border: 1px solid #E5D4BA;
+    }
+    .storage-item h4 {
+      color: var(--red-primary);
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    .storage-item ul {
+      padding-left: 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .spoil-box {
+      background: var(--brown);
+      color: var(--beige);
+      padding: 22px 26px;
+      border-radius: var(--radius);
+    }
+    .spoil-box h4 {
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+    .spoil-box ul {
+      padding-left: 18px;
+      font-size: 0.93rem;
+    }
+
+    /* GALLERY */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .gallery-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .gallery-card p {
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--brown);
+      text-align: center;
+    }
+
+    /* ORDER & SHIPPING */
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+    }
+    .info-panel {
+      background: var(--white);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .info-panel h3 {
+      font-size: 1.7rem;
+      color: var(--red-primary);
+      margin-bottom: 16px;
+    }
+    .info-row {
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    .info-row strong {
+      color: var(--brown);
+    }
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--brown);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #DFCDB5;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--beige);
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--red-primary);
+      background: var(--white);
+    }
+    .qr-social {
+      display: flex;
+      gap: 16px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .qr-box {
+      border: 1.5px dashed var(--gold);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      background: var(--beige);
+      width: 130px;
+    }
+    .qr-box img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin: 0 auto 6px;
+    }
+    .qr-box span {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--brown);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--red-dark);
+      color: #F2E2DC;
+      padding: 48px 0 24px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    .footer h4 {
+      color: var(--gold);
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+    .footer p, .footer li {
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+    .footer ul {
+      list-style: none;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 20px;
+      font-size: 0.85rem;
+      color: #D7C2BA;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .story-grid,
+      .product-layout,
+      .order-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 20px;
+        box-shadow: var(--shadow);
+      }
+      nav ul.active {
+        display: flex;
+      }
+      .mobile-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📞 Hotline: 0365 152 673 | ✉️ thanhhangd3005@gmail.com</span>
+      <span>🕒 Order Hours: 8:00 AM – 5:00 PM | Nationwide Delivery in Vietnam</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand">
+        <img src="logo.jpg" alt="Banh Cay Nguyen Village Logo">
+        <div class="brand-text">
+          <strong>Banh Cay Nguyen Village</strong>
+          <span>Bánh Cáy Làng Nguyễn • A Taste of Sweetness</span>
+        </div>
+      </a>
+      <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#product">Product</a></li>
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#storage">Storage</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#order" class="nav-cta">Order Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">Traditional Vietnamese Specialty • Thai Binh</span>
+        <h1>Banh Cay Nguyen Village</h1>
+        <div class="slogan">A Taste of Sweetness</div>
+        <p>Preserving centuries of artisanal cake-making heritage from Nguyen Village, Nguyen Xa, Thai Binh. Every piece offers a harmonious blend of crispy puffed rice, nutty peanuts and sesame, warm ginger, and gentle malt sweetness.</p>
+        <div class="hero-buttons">
+          <a href="#order" class="btn btn-gold">Order Now • 35,000 VND</a>
+          <a href="#story" class="btn btn-outline-light">Discover Our Story</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="banner-hero.png" alt="Banh Cay Nguyen Village Banner - A Taste of Sweetness">
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY & INTRO -->
+  <section id="story" class="section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Us</span>
+        <h2>The Story of the Cake Makers</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-img-card">
+          <img src="banner-story.jpg" alt="Glutinous rice harvest illustration in Nguyen Village">
+        </div>
+        <div class="story-content">
+          <h3>The Soul of Thai Binh's Culinary Heritage</h3>
+          <p>Banh Cay is one of Vietnam's most cherished traditional specialties, deeply rooted in the culinary culture of Nguyen Village, Nguyen Xa Commune, Thai Binh Province. For generations, it has been more than just a rustic treat—it has served as a meaningful offering during Lunar New Year (Tet) and weddings.</p>
+          <p>Legend has it that the craft of making Banh Cay in Nguyen Village began hundreds of years ago through secret family recipes passed down from generation to generation. Today, we preserve its authentic traditional spirit while refining it to delight modern palates around the world.</p>
+          <div class="commitment-box">
+            <strong>Our Quality Commitment</strong>
+            Every batch is handcrafted <strong>without preservatives or artificial flavorings</strong>. We carefully inspect each step to guarantee balanced sweetness, pleasant crunch, and the most authentic taste of Vietnamese tradition.
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-top: 64px; margin-bottom: 24px;">
+        <span class="section-tag">Artisanal Craft</span>
+        <h2>5 Handcrafted Production Steps</h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="step-num">1</div>
+          <h4>Ingredient Selection</h4>
+          <p>Carefully choosing golden-flower glutinous rice, peanuts, sesame, fresh ginger, coconut, malt syrup, cane sugar, and natural spices.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">2</div>
+          <h4>Preparation</h4>
+          <p>Glutinous rice is steamed, pounded, or popped until crispy. Peanuts, sesame, and coconut are roasted golden. Fresh ginger is minced with cane sugar.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">3</div>
+          <h4>Cooking & Mixing</h4>
+          <p>Malt syrup is gently melted and blended evenly with all prepared ingredients to create the signature chewy, fragrant bind.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">4</div>
+          <h4>Molding & Cutting</h4>
+          <p>The warm mixture is pressed firmly into wooden molds, cooled naturally, and sliced into neat, bite-sized rectangular bars.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">5</div>
+          <h4>Careful Packaging</h4>
+          <p>Sealed tightly in jars or zip pouches to lock in crunchiness, aroma, and authentic flavor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <section id="product" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Signature Treat</span>
+        <h2>Our Product</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="product-layout">
+        <div class="product-gallery">
+          <img src="san-pham-hu.jpg" alt="Original Banh Cay Nguyen Village in jar with tea" class="featured">
+          <img src="san-pham-combo.jpg" alt="Banh Cay jar and zip pouch">
+          <img src="bo-san-pham-tet.jpg" alt="Tet 2027 Gift Set Banh Cay Nguyen Village">
+        </div>
+
+        <div class="product-card">
+          <span class="section-tag" style="margin-bottom: 4px;">Best Seller</span>
+          <h3>Banh Cay Nguyen Village — Original Flavor</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Authentic Thai Binh heritage recipe: lightly sweet, delightfully crisp and chewy, nutty with roasted peanuts and sesame, and warmed by a hint of fresh ginger. Pairs wonderfully with hot Vietnamese tea and makes a thoughtful cultural gift.</p>
+          <div class="price-tag">35,000 VND</div>
+          <ul class="spec-list">
+            <li><span>Net Weight</span><span>500g</span></li>
+            <li><span>Shelf Life</span><span>6 months from manufacturing date</span></li>
+            <li><span>Production Origin</span><span>Nguyen Village, Nguyen Xa, Thai Binh</span></li>
+            <li><span>Sales Point</span><span>Dinh Cong, Hoang Mai, Hanoi</span></li>
+            <li><span>Delivery Area</span><span>Nationwide (Vietnam)</span></li>
+            <li><span>Order Hours</span><span>8:00 AM – 5:00 PM daily</span></li>
+          </ul>
+          <a href="#order" class="btn btn-red">Order Now — 35,000 VND / 500g</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section id="ingredients" class="section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Transparent Sourcing</span>
+        <h2>Natural Ingredients</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="ingredients-grid">
+        <div class="ing-card">
+          <h3>Core Ingredients</h3>
+          <ul>
+            <li><strong>Golden-Flower Glutinous Rice (Nếp cái hoa vàng):</strong> Plump, aromatic grains that give a chewy and fragrant steamed-rice base.</li>
+            <li><strong>Peanuts & Sesame Seeds:</strong> Roasted to perfection for rich nuttiness and a crisp, fragrant outer coating.</li>
+            <li><strong>Pork Fat:</strong> Marinated with sugar and salt before preparation to give the puffed "cáy" bits their airy, rich crispness.</li>
+            <li><strong>Sugar & Malt Syrup:</strong> Cooked into a smooth binder that unites every ingredient with delicate sweetness.</li>
+          </ul>
+        </div>
+
+        <div class="ing-card">
+          <h3>Natural Color & Aroma</h3>
+          <ul>
+            <li><strong>Gac Fruit & Gardenia Seeds (Quả dành dành):</strong> Create natural vibrant red and golden-yellow hues resembling crab roe ("cáy").</li>
+            <li><strong>Fresh Ginger, Tangerine Peel, Coconut & Candied Winter Melon:</strong> Add gentle spicy warmth, refreshing citrus aroma, and pleasant chewiness when enjoyed with tea.</li>
+            <li><strong>Pomelo Blossom Oil / Carrot:</strong> Occasionally added in traditional family recipes to elevate fragrance and natural color.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="allergy-warning">
+        <h4>⚠️ Allergen Information</h4>
+        <p><strong>Contains Peanuts & Sesame:</strong> Both peanuts and sesame seeds are common food allergens and may cause mild to severe allergic reactions in sensitive individuals (such as hives, itching, or breathing difficulty). Other traditional ingredients (glutinous rice, malt syrup/sugar, gac, gardenia, ginger, candied winter melon/coconut, pork fat) are less common allergens, though individual sensitivities may vary.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORAGE -->
+  <section id="storage" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Keep It Fresh</span>
+        <h2>Storage Instructions</h2>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">Banh Cay naturally absorbs moisture in humid climates. Proper storage preserves its original flavor, crispness, and extends shelf life.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="storage-grid">
+        <div class="storage-item">
+          <h4>1. Keep in a Cool, Dry Place</h4>
+          <ul>
+            <li>Avoid direct sunlight and high humidity.</li>
+            <li>Keep away from heat sources and strong-smelling foods.</li>
+          </ul>
+        </div>
+        <div class="storage-item">
+          <h4>2. Seal Tightly After Opening</h4>
+          <ul>
+            <li>Store in an airtight container or resealable zip bag once opened.</li>
+            <li>Prevents humid air from softening the cake.</li>
+          </ul>
+        </div>
+        <div class="storage-item">
+          <h4>3. Consume Within Recommended Time</h4>
+          <ul>
+            <li>Shelf life ranges from 3–6 months depending on storage conditions (6 months printed on packaging).</li>
+            <li>Best enjoyed early for peak freshness and aroma.</li>
+          </ul>
+        </div>
+        <div class="storage-item">
+          <h4>4. Refrigeration Option</h4>
+          <ul>
+            <li>In hot and humid weather, you may refrigerate in the chiller compartment.</li>
+            <li>Let it sit at room temperature for about 10 minutes before eating to restore crispness.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spoil-box">
+        <h4>Signs of Spoilage (Do Not Consume):</h4>
+        <ul>
+          <li>Loss of crispness accompanied by an unusual or sour odor.</li>
+          <li>Visible mold growth or abnormal discoloration.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Real Moments</span>
+        <h2>Craftsmanship & Happy Customers</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="san-xuat.jpg" alt="Artisans slicing Banh Cay by hand">
+          <p>Hand-slicing fresh Banh Cay at our workshop</p>
+        </div>
+        <div class="gallery-card">
+          <img src="san-pham-thuc-te.jpg" alt="500g zip pouch and jar packaging">
+          <p>Convenient 500g zip pouches & airtight jars</p>
+        </div>
+        <div class="gallery-card">
+          <img src="khach-hang.jpg" alt="International visitors enjoying Banh Cay Nguyen Village">
+          <p>A beloved Vietnamese gift for international friends</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER & CONTACT -->
+  <section id="order" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact & Delivery</span>
+        <h2>Order Nationwide</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="order-grid">
+        <div class="info-panel">
+          <h3>Store Information</h3>
+          <div class="info-row"><strong>Production Workshop:</strong> Nguyen Village, Nguyen Xa, Thai Binh, Vietnam</div>
+          <div class="info-row"><strong>Hanoi Sales Point:</strong> Dinh Cong, Hoang Mai, Hanoi, Vietnam</div>
+          <div class="info-row"><strong>Phone / Zalo:</strong> <a href="tel:0365152673" style="color: var(--red-primary); font-weight: 700;">+84 365 152 673</a></div>
+          <div class="info-row"><strong>Email:</strong> <a href="mailto:thanhhangd3005@gmail.com">thanhhangd3005@gmail.com</a></div>
+          <div class="info-row"><strong>Order Hours:</strong> 8:00 AM – 5:00 PM daily</div>
+          <div class="info-row"><strong>Delivery Area:</strong> Nationwide across Vietnam</div>
+          <div class="info-row"><strong>Shipping, Payment & Return Policy:</strong> Please contact our hotline (+84 365 152 673) for fast shipping quotes and flexible payment assistance.</div>
+
+          <div class="qr-social">
+            <div class="qr-box">
+              <img src="qr-tiktok.png" alt="TikTok QR Code">
+              <span>TikTok</span>
+            </div>
+            <div class="qr-box">
+              <img src="qr-threads.png" alt="Threads QR Code">
+              <span>Threads</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-panel">
+          <h3>Quick Order Inquiry</h3>
+          <form id="orderForm" onsubmit="handleOrder(event)">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" required placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" required placeholder="Enter your contact number">
+            </div>
+            <div class="form-group">
+              <label for="qty">Quantity (500g Box/Pack - 35,000 VND each)</label>
+              <input type="number" id="qty" min="1" value="1" oninput="updateTotal()">
+            </div>
+            <div class="form-group">
+              <label for="address">Delivery Address *</label>
+              <textarea id="address" rows="2" required placeholder="Street address, ward/district, city/province"></textarea>
+            </div>
+            <div style="margin-bottom: 16px; font-weight: 700; color: var(--red-primary);">
+              Estimated Total: <span id="totalPrice">35,000 VND</span> <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 400;">(shipping fee excluded)</span>
+            </div>
+            <button type="submit" class="btn btn-red">Submit Order Inquiry</button>
+            <p id="orderSuccess" style="display: none; margin-top: 12px; color: #1E6B38; font-weight: 600; font-size: 0.92rem;">
+              Thank you! Your order inquiry has been received. Please call +84 365 152 673 or message us via TikTok/Threads to confirm delivery.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Banh Cay Nguyen Village</h4>
+          <p><em>Bánh Cáy Làng Nguyễn — A Taste of Sweetness</em></p>
+          <p>Traditional Thai Binh specialty handcrafted from natural ingredients, sharing the authentic sweetness of Vietnam with the world.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#product">Product & Pricing</a></li>
+            <li><a href="#ingredients">Ingredients & Allergens</a></li>
+            <li><a href="#storage">Storage Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <p>📍 Workshop: Nguyen Village, Nguyen Xa, Thai Binh</p>
+          <p>🏪 Store: Dinh Cong, Hoang Mai, Hanoi</p>
+          <p>📞 +84 365 152 673</p>
+          <p>✉️ thanhhangd3005@gmail.com</p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 Banh Cay Nguyen Village (Bánh Cáy Làng Nguyễn). All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('active');
+    }
+
+    function updateTotal() {
+      const qty = parseInt(document.getElementById('qty').value) || 1;
+      const total = qty * 35000;
+      document.getElementById('totalPrice').textContent = total.toLocaleString('en-US') + ' VND';
+    }
+
+    function handleOrder(e) {
+      e.preventDefault();
+      document.getElementById('orderSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
