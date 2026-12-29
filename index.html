@@ -1043,3 +1043,28 @@
   </script>
 </body>
 </html>
+Bánh Cáy Làng Nguyễn). All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('active');
+    }
+
+    function updateTotal() {
+      const qtyInput = document.getElementById('qty');
+      let qty = parseInt(qtyInput.value, 10);
+      if (isNaN(qty) || qty < 1) qty = 1;
+      const total = qty * 35000;
+      document.getElementById('totalPrice').textContent = total.toLocaleString('en-US') + ' VND';
+    }
+
+    function handleOrder(event) {
+      event.preventDefault();
+      document.getElementById('orderSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
